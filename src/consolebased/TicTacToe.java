@@ -28,7 +28,7 @@
 //					System.out.println("It's already filled choose another move..!!");
 //					continue;
 //				}
-//				board[row][col] = player;// X
+//				board[row][col] = player;
 //
 //				if (checkWinner()) {
 //					System.out.println(player + " congratulations!!! you won the game");
@@ -154,7 +154,7 @@ public class TicTacToe {
                 continue;
             }
 
-            board[row][col] = player; // X
+            board[row][col] = player; 
 
             if (checkWinner()) {
 
