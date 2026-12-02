@@ -33,7 +33,7 @@ public class Controller {
 
 			ATMApplication atm = new ATMApplication(customer);
 
-			// PIN verification
+			
 			int attempts = 0;
 			boolean login = false;
 

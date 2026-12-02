@@ -8,6 +8,15 @@ public class Book {
 	private double price;
 	private int year;
 
+	public Book(int bookId, String bookName, String author, double price, int year) {
+		this.bookId = bookId;
+		this.bookName = bookName;
+		this.author = author;
+		this.price = price;
+		this.year = year;
+		
+	}
+
 	public int getBookId() {
 		return bookId;
 	}
@@ -46,6 +55,11 @@ public class Book {
 
 	public void setYear(int year) {
 		this.year = year;
+	}
+
+	public void displayBook() {
+		// TODO Auto-generated method stub
+		
 	}
 
 }
